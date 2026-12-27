@@ -10,7 +10,3 @@
 | [s21_matrix](https://github.com/XayXay-jpg/C6_s21_matrix_ID_353530-1) | Matrix arithmetic, determinants and inversion | C |
 
 [All repositories →](https://github.com/XayXay-jpg?tab=repositories)
-
-### GitHub activity
-
-[![Contribution graph for XayXay-jpg](https://github-readme-activity-graph.vercel.app/graph?username=XayXay-jpg&bg_color=101010&color=cccccc&line=ffffff&point=aaaaaa&hide_border=true&hide_title=true&area=true&area_color=555555)](https://github.com/XayXay-jpg#year-list-container)
