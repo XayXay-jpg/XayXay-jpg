@@ -9,6 +9,7 @@ I write C and C++ at School 21 and in my own projects. Lately I’ve been gettin
 
 ### Personal projects
 
+- [AniLiberty for iOS](https://github.com/XayXay-jpg/aniliberty-ios-community) · An unofficial fork for iPhone and iPad that lets you download episodes and watch them offline.
 - [Sagemcom RTL8676S](https://github.com/XayXay-jpg/sagemcom-rtl8676s) · Linux firmware for the F@st 2304 ER router.
 - [MCP Server Manager](https://github.com/XayXay-jpg/MCP_Server_C-) · A desktop app for managing MCP servers across multiple machines.
 
